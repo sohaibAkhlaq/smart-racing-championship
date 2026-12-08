@@ -1,0 +1,74 @@
+[
+  {
+    "eventId": 1,
+    "type": "OilSpill",
+    "triggerTime": 12.0,
+    "priority": 3,
+    "target": 18,
+    "duration": 20.0,
+    "targetType": "Edge"
+  },
+  {
+    "eventId": 2,
+    "type": "ShortcutToggle",
+    "triggerTime": 20.0,
+    "priority": 2,
+    "target": 55,
+    "duration": 0.0,
+    "targetType": "Edge"
+  },
+  {
+    "eventId": 3,
+    "type": "RoadBlockage",
+    "triggerTime": 15.0,
+    "priority": 1,
+    "target": 9,
+    "duration": 25.0,
+    "targetType": "Edge"
+  },
+  {
+    "eventId": 4,
+    "type": "SpeedRestriction",
+    "triggerTime": 38.0,
+    "priority": 4,
+    "target": 10,
+    "duration": 15.0,
+    "targetType": "Edge"
+  },
+  {
+    "eventId": 5,
+    "type": "FuelStationToggle",
+    "triggerTime": 45.0,
+    "priority": 5,
+    "target": 39,
+    "duration": 25.0,
+    "targetType": "Vertex"
+  },
+  {
+    "eventId": 6,
+    "type": "NitroBoosterToggle",
+    "triggerTime": 50.0,
+    "priority": 6,
+    "target": 40,
+    "duration": 25.0,
+    "targetType": "Vertex"
+  },
+  {
+    "eventId": 7,
+    "type": "ShortcutToggle",
+    "triggerTime": 50.0,
+    "priority": 2,
+    "target": 55,
+    "duration": 0.0,
+    "targetType": "Edge"
+  },
+  {
+    "eventId": 8,
+    "type": "CancelEvent",
+    "triggerTime": 30.0,
+    "priority": 1,
+    "target": 4,
+    "duration": 0.0,
+    "targetType": "Event"
+  }
+]

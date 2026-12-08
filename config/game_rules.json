@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "laps": 3,
+    "maxFuel": 100.0,
+    "startFuel": 100.0,
+    "fuelScale": 10,
+    "maxNitro": 3,
+    "startNitro": 2,
+    "nitroSpeedMultiplier": 1.5,
+    "nitroDurationSec": 4.0,
+    "nitroFuelMultiplier": 2.0,
+    "maxFuelPurchasePerStop": 40.0,
+    "stationFixedStopDelaySec": 3.0,
+    "refuelThresholdPercent": 0.25,
+    "timeLimitSec": 180.0,
+    "pointsTable": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+    "bonusPoints": 0
+  },
+  "costNormalization": {
+    "refDistance": 100.0,
+    "refTime": 2.0,
+    "refFuel": 1.0,
+    "refDifficulty": 2.0,
+    "refObstacle": 4.0
+  },
+  "presets": {
+    "Balanced": { "w_d": 0.25, "w_t": 0.35, "w_f": 0.20, "w_r": 0.10, "w_o": 0.10 },
+    "Speed":    { "w_d": 0.10, "w_t": 0.70, "w_f": 0.05, "w_r": 0.10, "w_o": 0.05 },
+    "Economy":  { "w_d": 0.15, "w_t": 0.15, "w_f": 0.55, "w_r": 0.10, "w_o": 0.05 },
+    "Safety":   { "w_d": 0.10, "w_t": 0.15, "w_f": 0.10, "w_r": 0.35, "w_o": 0.30 }
+  }
+}
